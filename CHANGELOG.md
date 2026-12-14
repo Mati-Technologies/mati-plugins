@@ -1,3 +1,7 @@
+# Retrait du 14 décembre 2026
+
+Le plugin et les automatismes de distribution sont retirés. Les notes suivantes sont historiques.
+
 # Versions du plugin Mati Brain
 
 ## 0.2.0 — 2026-09-17
